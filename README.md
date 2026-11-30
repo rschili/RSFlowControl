@@ -1,5 +1,8 @@
 # RSFlowControl
 
+> [!NOTE]  
+> I stopped using this package, but it still works. I will probably not publish any new versions of it though.
+
 ## Scope
 
 This package contains some utility classes that have zero dependencies and are concerned with flow control.
